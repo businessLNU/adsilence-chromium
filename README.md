@@ -4,9 +4,9 @@
 [![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue.svg)](LICENSE)
 [![Manifest V3](https://img.shields.io/badge/Manifest-V3-success)](https://github.com/businessLNU/adsilence)
 
-The built release of **AdSilence**, a free, open-source **ad blocker for Google Chrome** and every Chromium browser: **Brave**, **Opera**, **Vivaldi** and **Microsoft Edge**. Version 1.0.4.
+The built release of **AdSilence**, a free, open-source **ad blocker for Google Chrome** and every Chromium browser: **Brave** and **Vivaldi**. Version 1.0.4.
 
-AdSilence is a **Manifest V3 ad blocker**, **pop-up blocker**, **tracker blocker** and **cookie banner blocker** in one Chrome extension. It does **not** request the `webRequest` permission: Chrome applies the rules itself through `declarativeNetRequest`, so your browsing history never passes through us. A **uBlock Origin alternative for Chrome** that runs under Manifest V3.
+AdSilence is a **Manifest V3 ad blocker**, **pop-up blocker**, **tracker blocker** and **cookie banner blocker** in one Chrome extension. It does **not** request the `webRequest` permission: Chrome applies the rules itself through `declarativeNetRequest`, so your browsing history never passes through us.
 
 ## What it blocks — free, no account
 
@@ -24,7 +24,7 @@ AdSilence is a **Manifest V3 ad blocker**, **pop-up blocker**, **tracker blocker
 
 ## Install in Chrome
 
-The easiest way: **[AdSilence in the Chrome Web Store](https://chromewebstore.google.com/detail/aapplploeajcbogegjgnnfgapdjjmoin)**. Requires Chrome 121 or newer. Brave, Opera, Vivaldi and Edge install from the same page.
+The easiest way: **[AdSilence in the Chrome Web Store](https://chromewebstore.google.com/detail/aapplploeajcbogegjgnnfgapdjjmoin)**. Requires Chrome 121 or newer. Brave and Vivaldi install from the same page.
 
 To load this build manually (developer mode):
 
@@ -41,7 +41,7 @@ To load this build manually (developer mode):
 **Is this the same as the Chrome Web Store version?**
 Yes. This repository is written automatically by the release pipeline, and every version matches, file for file, the package submitted to the Chrome Web Store — so you can check exactly what you install. Right after a release the store may still show the previous version until its review is done.
 
-**Does it work in Brave, Opera, Vivaldi and Edge?**
+**Does it work in Brave and Vivaldi?**
 Yes. All Chromium-based browsers install Chrome extensions from the Chrome Web Store.
 
 **Where is the source code?**
@@ -56,4 +56,4 @@ In [businessLNU/adsilence](https://github.com/businessLNU/adsilence), under the 
 
 ---
 
-**Keywords:** Chrome ad blocker · ad blocker for Chrome · adblock Chrome · free ad blocker · Manifest V3 ad blocker · MV3 · Chrome extension · uBlock Origin alternative · YouTube ad blocker · pop-up blocker · tracker blocker · cookie banner blocker · privacy extension · Brave · Opera · Vivaldi · Microsoft Edge · Chromium · Werbeblocker für Chrome · bloqueur de pub Chrome
+**Keywords:** Chrome ad blocker · ad blocker for Chrome · adblock Chrome · free ad blocker · Manifest V3 ad blocker · MV3 · Chrome extension · YouTube ad blocker · pop-up blocker · tracker blocker · cookie banner blocker · privacy extension · Brave · Vivaldi · Chromium · Werbeblocker für Chrome · bloqueur de pub Chrome
